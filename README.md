@@ -1,7 +1,9 @@
 **Bootcamp: Reclame Aqui - Dados e IA na Prática**
+
 Bem-vindo ao repositório oficial do bootcamp Reclame Aqui: Dados e IA na Prática! Este projeto tem como objetivo explorar o cruzamento entre análise de dados, inteligência artificial e resolução de problemas reais de experiência do consumidor, estruturando ferramentas e dashboards voltados para eficiência e tomada de decisão.
 
 📁 **Estrutura do Repositório e Arquivos do Projeto**
+
 O repositório está organizado para integrar automações em planilhas, estruturação de dados financeiros/investimentos e organização estratégica. Abaixo estão os detalhes dos principais arquivos que compõem este material prático:
 
 **Ferramenta de Investimentos (Criando uma ferramenta de investimentos DIO.xlsx)**
@@ -18,4 +20,4 @@ Aba INFORMES: Central de consolidação de informes de rendimentos recebidos de 
 
 Aba NOTAS: Registro detalhado de notas de corretagem, operações em renda variável e apuração de resultados.
 
-Aba TABELAS: Tabelas auxiliares de alíquotas, códigos de bens/direitos e parâmetros legais vigentes para a declaração.
+Aba TABELAS: Tabelas auxiliares de alíquotas, códigos de bens/direitos e parâmetros legais vigentes para a declaração. (Oculta)
